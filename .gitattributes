@@ -1,0 +1,2 @@
+# Keep the bytes of archived CSVs used by the run metadata hashes.
+*.csv -text

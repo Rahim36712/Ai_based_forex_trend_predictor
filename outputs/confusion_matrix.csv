@@ -1,0 +1,13 @@
+model,actual,predicted,count
+Logistic Regression,down_or_flat,down_or_flat,718
+Logistic Regression,down_or_flat,up,471
+Logistic Regression,up,down_or_flat,407
+Logistic Regression,up,up,714
+Random Forest,down_or_flat,down_or_flat,671
+Random Forest,down_or_flat,up,518
+Random Forest,up,down_or_flat,497
+Random Forest,up,up,624
+XGBoost,down_or_flat,down_or_flat,650
+XGBoost,down_or_flat,up,539
+XGBoost,up,down_or_flat,465
+XGBoost,up,up,656

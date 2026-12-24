@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-12-16T17:29:32.023742+00:00",
+  "python_version": "3.14.10",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "xgboost": "3.4.1",
+    "yfinance": "1.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "predictions_file": "outputs/oof_predictions.csv",
+  "predictions_sha256": "54faf493242881ff853d8b7e819e69dfa6a0920c1dfb4ba793a0f889cd0e6c9c",
+  "market_data_file": "data/raw/eurusd_daily.csv",
+  "market_data_sha256": "0c929341c71855094cc00035f106ae6974814130d1e8e488ec304fafec1d05a2",
+  "horizon": 5,
+  "transaction_cost_bps_round_trip": 0,
+  "return_convention": "Signed EUR/USD price return on USD entry notional",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_confidence": 0.95,
+  "bootstrap_seed": 42
+}

@@ -1,0 +1,19 @@
+{
+  "source": "Yahoo Finance",
+  "ticker": "EURUSD=X",
+  "interval": "1d",
+  "requested_start_inclusive": "2003-01-01",
+  "requested_end_exclusive": null,
+  "actual_start": "2003-12-01",
+  "actual_end": "2026-12-14",
+  "rows": 5843,
+  "downloaded_at_utc": "2026-12-15T18:28:56.479157+00:00",
+  "csv_sha256": "0c929341c71855094cc00035f106ae6974814130d1e8e488ec304fafec1d05a2",
+  "python_version": "3.14.10",
+  "yfinance_version": "1.8.0",
+  "original_download_csv_sha256": "2d52644a6c7c27c4a87a6b07129ba94d08a1d6e4a6f9cff1ef9951ecd4cdd161",
+  "original_download_rows": 5844,
+  "original_download_actual_end": "2026-12-15",
+  "effective_end_exclusive": "2026-12-15",
+  "archived_snapshot_filter": "Exclude rows on or after the UTC download date to avoid partial daily bars."
+}
